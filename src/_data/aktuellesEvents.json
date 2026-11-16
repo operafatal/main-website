@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-11",
+  "updated": "2026-11-16",
   "sourcesNote": "Termine aus solfaghari.com/termine, Goetheanum-Bühne, LinkedIn, Daniel Behle, Operabase sowie bestehenden lokalen Daten abgeglichen. Persönliche News werden nicht ausgespielt.",
   "categories": [
     {
@@ -640,6 +640,28 @@
       "sources": [
         {
           "label": "Klientinnenangabe / Vortragsflyer",
+          "href": ""
+        }
+      ]
+    },
+    {
+      "id": "barockarien-passionen-freiburg-2027",
+      "category": "meisterkurs",
+      "categoryLabel": "Meisterkurs",
+      "dateLabel": "12.–14. Februar 2027, jeweils 10–17 Uhr",
+      "sortDate": "2027-02-12",
+      "endDate": "2027-02-14",
+      "day": "12–14",
+      "month": "Feb 2027",
+      "title": "Barockarien & Passionen",
+      "subtitle": "Meisterkurs Musikdrama für Sänger:innen · Ausdruck · Affekt · Subtext",
+      "location": "Aula KHG, Freiburg",
+      "summary": "Drei Tage Arbeit an Barockarien und Passionen mit Jasmin Solfaghari – Ausdruck, Affekt und Subtext.",
+      "href": "/meisterkurse-coaching/#meisterkurse:modal-barockarien-passionen-freiburg-2027",
+      "buttonLabel": "Details öffnen",
+      "sources": [
+        {
+          "label": "Klientinnenangabe / Kursflyer",
           "href": ""
         }
       ]

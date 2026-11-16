@@ -144,5 +144,32 @@
         }
       ]
     }
+  },
+  {
+    "id": "barockarien-passionen-freiburg-2027",
+    "status": "offen",
+    "date": "12.–14. Februar 2027",
+    "sortDate": "2027-02-12",
+    "meta": "Meisterkurs",
+    "location": "Aula des KHG, Freiburg",
+    "name": "Barockarien & Passionen",
+    "description": "Ausdruck · Affekt · Subtext",
+    "tags": [
+      "Barock"
+    ],
+    "veranstalter": "Jasmin Solfaghari",
+    "details": {
+      "zeiten": "jeweils 10–17 Uhr",
+      "adresse": "Aula KHG, Lorettostr. 20, 79100 Freiburg",
+      "intro": [
+        "Meisterkurs Musikdrama für Sänger:innen: drei Tage Arbeit an Barockarien und Passionen – mit Fokus auf Ausdruck, Affekt und Subtext."
+      ],
+      "bewerbung": [
+        {
+          "label": "Anmeldung & Informationen",
+          "email": "masterclass@solfaghari.com"
+        }
+      ]
+    }
   }
 ]
