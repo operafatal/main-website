@@ -1838,7 +1838,19 @@
         "caption": "Plakat: Jazz am Helmholtzplatz e.V.",
         "position": "center top"
       },
-      "gallery": [],
+      "galleryStartIndex": 0,
+      "gallery": [
+        {"src": "/assets/img/la-cabine-telephonique/la-cabine-szene-01.jpg", "alt": "La cabine téléphonique - Bühne mit Telefonzelle: Anruferin in der Zelle, davor die Wartenden", "caption": "La cabine téléphonique - Szenenfoto", "position": "center 8%", "scale": 1},
+        {"src": "/assets/img/la-cabine-telephonique/la-cabine-szene-02.jpg", "alt": "La cabine téléphonique - Die Wartenden protestieren mit erhobenen Büchern und Zeitungen", "caption": "La cabine téléphonique - Szenenfoto", "position": "center 40%", "scale": 1},
+        {"src": "/assets/img/la-cabine-telephonique/la-cabine-szene-03.jpg", "alt": "La cabine téléphonique - Ensembleszene um einen Vogelkäfig mit rotem Papagei", "caption": "La cabine téléphonique - Szenenfoto", "position": "center 40%", "scale": 1},
+        {"src": "/assets/img/la-cabine-telephonique/la-cabine-szene-04.jpg", "alt": "La cabine téléphonique - Anruferin mit Sonnenbrille am Telefon, hinter ihr der drängende Herr mit Hut", "caption": "La cabine téléphonique - Szenenfoto", "position": "center 25%", "scale": 1},
+        {"src": "/assets/img/la-cabine-telephonique/la-cabine-szene-05.jpg", "alt": "La cabine téléphonique - Dame mit Regenhaube und Herr mit Hut im Streitgespräch", "caption": "La cabine téléphonique - Szenenfoto", "position": "center 50%", "scale": 1},
+        {"src": "/assets/img/la-cabine-telephonique/la-cabine-szene-06.jpg", "alt": "La cabine téléphonique - Vier Wartende mit Buch und Zeitschrift, vorn zwei Musiker", "caption": "La cabine téléphonique - Szenenfoto", "position": "center 30%", "scale": 1},
+        {"src": "/assets/img/la-cabine-telephonique/la-cabine-szene-07.jpg", "alt": "La cabine téléphonique - Junge Frau mit rotem Haarband sitzt neben ihrem Koffer in der Telefonzelle", "caption": "La cabine téléphonique - Szenenfoto", "position": "center 20%", "scale": 1},
+        {"src": "/assets/img/la-cabine-telephonique/la-cabine-szene-08.jpg", "alt": "La cabine téléphonique - Drei Wartende mit Milchkanne, Handtasche und Regenhaube", "caption": "La cabine téléphonique - Szenenfoto", "position": "center 30%", "scale": 1},
+        {"src": "/assets/img/la-cabine-telephonique/la-cabine-szene-09.jpg", "alt": "La cabine téléphonique - Drei Wartende beugen sich über den Papagei im Vogelkäfig", "caption": "La cabine téléphonique - Szenenfoto", "position": "center 50%", "scale": 1},
+        {"src": "/assets/img/la-cabine-telephonique/la-cabine-team.jpg", "alt": "La cabine téléphonique - Ensemble und Team von La cabine téléphonique mit dem Schild der Telefonzelle", "caption": "La cabine téléphonique - Ensemble und Team", "position": "center 45%", "scale": 1}
+      ],
       "sourceUrl": "https://www.jazzamhelmholtzplatz.com/Ausfuehrliches-Konzertprogramm/",
       "note": "Deutsche Erstaufführung am 4. Dezember 2026, weitere Vorstellung am 11. Dezember 2026. Opéra bouffe im Rahmen „Die lustigen Komponistinnen“.",
       "credits": {
