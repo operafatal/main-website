@@ -19,6 +19,13 @@
       card.classList.add("course-preview-card--vergangen");
       card.querySelector(".course-preview-card__badge").textContent = "Vergangen";
 
+      // Nothing to book anymore: drop costs and application from the modal.
+      const modal = document.getElementById(card.dataset.courseModalOpen || "");
+      if (modal) {
+        modal.querySelectorAll("[data-course-booking]").forEach((part) => part.remove());
+        card.setAttribute("aria-label", card.getAttribute("aria-label").replace(" & Anmeldung", ""));
+      }
+
       const target = timeline.querySelector("[data-load-more-item]") || timeline.querySelector("[data-load-more-button]");
       item.setAttribute("data-load-more-item", "");
       timeline.insertBefore(item, target);

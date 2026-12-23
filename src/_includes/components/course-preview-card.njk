@@ -25,7 +25,7 @@
   } %}
   {% set statusLabel = statusLabels[course.status] %}
   {% if course.details %}
-    <button type="button" class="course-preview-card course-preview-card--{{ course.status }}" data-course-modal-open="modal-{{ course.id }}" aria-label="{{ course.name }} — Details &amp; Anmeldung">
+    <button type="button" class="course-preview-card course-preview-card--{{ course.status }}" data-course-modal-open="modal-{{ course.id }}" aria-label="{{ course.name }} — Details{% if course.status != "vergangen" %} &amp; Anmeldung{% endif %}">
       <span class="course-preview-card__badge">{{ statusLabel }}</span>
       <div class="course-preview-card__header">
         <p class="course-preview-card__date">{{ course.date }}</p>
