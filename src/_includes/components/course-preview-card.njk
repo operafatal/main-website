@@ -45,6 +45,9 @@
       {% if course.veranstalter %}
         <p class="course-preview-card__veranstalter" translate="no">{{ course.veranstalter }}</p>
       {% endif %}
+      {% if course.details.klavier %}
+        <p class="course-preview-card__veranstalter course-preview-card__klavier">Klavier: <span translate="no">{{ course.details.klavier }}</span></p>
+      {% endif %}
       <span class="course-preview-card__more">Mehr erfahren &rarr;</span>
     </button>
   {% else %}

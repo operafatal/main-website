@@ -596,6 +596,11 @@ button.course-preview-card {
   color: var(--color-text-faint);
 }
 
+/* Pianist line only matters while a course can still be booked. */
+.course-preview-card--vergangen .course-preview-card__klavier {
+  display: none;
+}
+
 .course-timeline {
   display: grid;
   gap: var(--space-4);
