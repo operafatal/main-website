@@ -5,6 +5,7 @@
     "status": "offen",
     "date": "27.–29. Oktober 2026",
     "sortDate": "2026-10-27",
+    "endDate": "2026-10-29",
     "meta": "Meisterkurs",
     "location": "nosolo studios Stuttgart",
     "name": "Requiem Studies Part I",
@@ -47,6 +48,7 @@
     "status": "vergangen",
     "date": "20.–22. Oktober 2026",
     "sortDate": "2026-10-20",
+    "endDate": "2026-10-22",
     "meta": "Meisterkurs",
     "location": "nosolo studios Stuttgart",
     "name": "Tristan | Ring | Parsifal",
@@ -80,15 +82,16 @@
     "status": "vergangen",
     "date": "16.–18. Dezember 2026",
     "sortDate": "2026-12-16",
+    "endDate": "2026-12-18",
     "meta": "Meisterkurs",
-    "location": "Aula des KHG, Freiburg",
+    "location": "Aula der KHG, Freiburg",
     "name": "Vorsingetraining | Diktion | Präsenz",
     "description": "",
     "tags": [],
     "veranstalter": "Jasmin Solfaghari, gefördert vom Richard-Wagner-Verband Freiburg",
     "details": {
       "zeiten": "Abschlusskonzert am 18. Dezember, 15 Uhr (Eintritt frei, Spenden erbeten)",
-      "adresse": "Aula des KHG, Lorettostr. 20, 79100 Freiburg",
+      "adresse": "Aula der KHG, Lorettostr. 20, 79100 Freiburg",
       "klavier": "Philipp Rivinius",
       "intro": [
         "Arbeit mit und ohne Klavierbegleitung an Partien, die gezielt für Vorsingen vorbereitet werden sollen. Drei Tage Einzel- und Gruppenunterricht: musikalische Struktur, Dramaturgie, Diktion, dramatischer Ausdruck.",
@@ -110,6 +113,7 @@
     "status": "vergangen",
     "date": "9.–12. April 2026",
     "sortDate": "2026-04-09",
+    "endDate": "2026-04-12",
     "meta": "Meisterklasse mit Konzert",
     "location": "Lenbachhaus München",
     "name": "Tristan | Ring | Parsifal",
@@ -150,8 +154,9 @@
     "status": "offen",
     "date": "12.–14. Februar 2027",
     "sortDate": "2027-02-12",
+    "endDate": "2027-02-14",
     "meta": "Meisterkurs",
-    "location": "Aula des KHG, Freiburg",
+    "location": "Aula der KHG, Freiburg",
     "name": "Barockarien & Passionen",
     "description": "Ausdruck · Affekt · Subtext",
     "tags": [
@@ -159,11 +164,97 @@
     ],
     "veranstalter": "Jasmin Solfaghari",
     "details": {
-      "zeiten": "jeweils 10–17 Uhr",
+      "zeiten": "jeweils 10–13 und 15–18 Uhr",
       "adresse": "Aula KHG, Lorettostr. 20, 79100 Freiburg",
       "intro": [
-        "Meisterkurs Musikdrama für Sänger:innen: drei Tage Arbeit an Barockarien und Passionen – mit Fokus auf Ausdruck, Affekt und Subtext."
+        "Meisterkurs Musikdrama für Sänger:innen: drei Tage Arbeit an Barockarien und Passionen – mit Fokus auf Ausdruck, Affekt und Subtext.",
+        "Den Abschluss bildet ein moderiertes Konzert, in dem die erarbeiteten Stücke dem Publikum präsentiert werden."
       ],
+      "bewerbung": [
+        {
+          "label": "Anmeldung & Informationen",
+          "email": "masterclass@solfaghari.com"
+        }
+      ],
+      "kosten": "350 €"
+    }
+  },
+  {
+    "id": "music-drama-class-freiburg-april-2027",
+    "status": "offen",
+    "date": "16.–18. April 2027",
+    "sortDate": "2027-04-16",
+    "endDate": "2027-04-18",
+    "meta": "Meisterkurs",
+    "location": "Aula der KHG, Freiburg",
+    "name": "Music Drama Class",
+    "description": "Vorsingtraining · Rollenarbeit · Repertoire nach Wahl",
+    "tags": [],
+    "veranstalter": "Jasmin Solfaghari",
+    "details": {
+      "zeiten": "jeweils 10–13 und 15–18 Uhr",
+      "adresse": "Aula KHG, Lorettostr. 20, 79100 Freiburg",
+      "intro": [
+        "Im Mittelpunkt steht das Zusammenspiel von Musik, Text, Körper und innerem Erleben: die Erarbeitung einer Figur, ihr Subtext und die Wahrhaftigkeit des szenischen Ausdrucks.",
+        "Vorsingtraining, Rollenarbeit, Wagner-Partien oder Repertoire nach Wahl – gearbeitet wird an den individuellen künstlerischen Anliegen der Teilnehmer:innen. Den Abschluss bildet ein moderiertes Konzert, in dem die erarbeiteten Stücke dem Publikum präsentiert werden."
+      ],
+      "kosten": "350 €",
+      "bewerbung": [
+        {
+          "label": "Anmeldung & Informationen",
+          "email": "masterclass@solfaghari.com"
+        }
+      ]
+    }
+  },
+  {
+    "id": "music-drama-class-freiburg-mai-2027",
+    "status": "offen",
+    "date": "7.–9. Mai 2027",
+    "sortDate": "2027-05-07",
+    "endDate": "2027-05-09",
+    "meta": "Meisterkurs",
+    "location": "Aula der KHG, Freiburg",
+    "name": "Music Drama Class",
+    "description": "Vorsingtraining · Rollenarbeit · Repertoire nach Wahl",
+    "tags": [],
+    "veranstalter": "Jasmin Solfaghari",
+    "details": {
+      "zeiten": "jeweils 10–13 und 15–18 Uhr",
+      "adresse": "Aula KHG, Lorettostr. 20, 79100 Freiburg",
+      "intro": [
+        "Im Mittelpunkt steht das Zusammenspiel von Musik, Text, Körper und innerem Erleben: die Erarbeitung einer Figur, ihr Subtext und die Wahrhaftigkeit des szenischen Ausdrucks.",
+        "Vorsingtraining, Rollenarbeit, Wagner-Partien oder Repertoire nach Wahl – gearbeitet wird an den individuellen künstlerischen Anliegen der Teilnehmer:innen. Den Abschluss bildet ein moderiertes Konzert, in dem die erarbeiteten Stücke dem Publikum präsentiert werden."
+      ],
+      "kosten": "350 €",
+      "bewerbung": [
+        {
+          "label": "Anmeldung & Informationen",
+          "email": "masterclass@solfaghari.com"
+        }
+      ]
+    }
+  },
+  {
+    "id": "music-drama-class-freiburg-september-2027",
+    "status": "offen",
+    "date": "24.–26. September 2027",
+    "sortDate": "2027-09-24",
+    "endDate": "2027-09-26",
+    "meta": "Meisterkurs",
+    "location": "Aula der KHG, Freiburg",
+    "name": "Music Drama Class",
+    "description": "Vorsingtraining · Rollenarbeit · Repertoire nach Wahl",
+    "tags": [],
+    "veranstalter": "Jasmin Solfaghari",
+    "details": {
+      "zeiten": "jeweils 10–13 und 15–18 Uhr",
+      "adresse": "Aula KHG, Lorettostr. 20, 79100 Freiburg",
+      "intro": [
+        "Im Mittelpunkt steht das Zusammenspiel von Musik, Text, Körper und innerem Erleben: die Erarbeitung einer Figur, ihr Subtext und die Wahrhaftigkeit des szenischen Ausdrucks.",
+        "Vorsingtraining, Rollenarbeit, Wagner-Partien oder Repertoire nach Wahl – gearbeitet wird an den individuellen künstlerischen Anliegen der Teilnehmer:innen. Den Abschluss bildet ein moderiertes Konzert, in dem die erarbeiteten Stücke dem Publikum präsentiert werden."
+      ],
+      "kosten": "350 €",
       "bewerbung": [
         {
           "label": "Anmeldung & Informationen",

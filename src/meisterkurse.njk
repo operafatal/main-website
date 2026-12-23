@@ -31,15 +31,11 @@ permalink: /meisterkurse-coaching/
   <section class="work-tab-panel" id="panel-meisterkurse" role="tabpanel" aria-labelledby="tab-meisterkurse" data-work-panel="meisterkurse">
     <div class="meisterkurse-layout">
       <div class="meisterkurse-layout__main">
-        <div class="course-timeline" data-load-more data-load-more-step="3">
+        <div class="course-timeline" data-course-timeline data-load-more data-load-more-step="3">
           {% for course in alleKurseChronologisch %}
-            {% if course.status == "vergangen" %}
-              <div data-load-more-item>
-                {{ coursePreviewCard(course) }}
-              </div>
-            {% else %}
+            <div data-course-item data-end-date="{{ course.endDate }}"{% if course.status == "vergangen" %} data-load-more-item{% endif %}>
               {{ coursePreviewCard(course) }}
-            {% endif %}
+            </div>
           {% endfor %}
           <button class="load-more-button" type="button" data-load-more-button>Ältere anzeigen</button>
         </div>

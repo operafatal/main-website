@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-12-23",
   "sourcesNote": "Termine aus solfaghari.com/termine, Goetheanum-Bühne, LinkedIn, Daniel Behle, Operabase sowie bestehenden lokalen Daten abgeglichen. Persönliche News werden nicht ausgespielt.",
   "categories": [
     {
@@ -324,7 +324,7 @@
       "month": "Dez 2026",
       "title": "Vorsingtraining | Diktion | Präsenz",
       "subtitle": "Meisterkurs mit Abschlusskonzert",
-      "location": "Aula des KHG, Freiburg",
+      "location": "Aula der KHG, Freiburg",
       "summary": "Drei Tage Arbeit an Partien für Vorsingen, Diktion und szenischer Präsenz; öffentliches Abschlusskonzert der Kursteilnehmer am 18. Dezember um 15 Uhr.",
       "href": "/meisterkurse-coaching/#meisterkurse:modal-vorsingetraining-diktion-praesenz",
       "buttonLabel": "Details öffnen",
@@ -648,7 +648,7 @@
       "id": "barockarien-passionen-freiburg-2027",
       "category": "meisterkurs",
       "categoryLabel": "Meisterkurs",
-      "dateLabel": "12.–14. Februar 2027, jeweils 10–17 Uhr",
+      "dateLabel": "12.–14. Februar 2027, jeweils 10–13 und 15–18 Uhr",
       "sortDate": "2027-02-12",
       "endDate": "2027-02-14",
       "day": "12–14",
@@ -662,6 +662,72 @@
       "sources": [
         {
           "label": "Klientinnenangabe / Kursflyer",
+          "href": ""
+        }
+      ]
+    },
+    {
+      "id": "music-drama-class-freiburg-april-2027",
+      "category": "meisterkurs",
+      "categoryLabel": "Meisterkurs",
+      "dateLabel": "16.–18. April 2027, jeweils 10–13 und 15–18 Uhr",
+      "sortDate": "2027-04-16",
+      "endDate": "2027-04-18",
+      "day": "16–18",
+      "month": "Apr 2027",
+      "title": "Music Drama Class",
+      "subtitle": "Meisterkurs mit Abschlusskonzert",
+      "location": "Aula KHG, Freiburg",
+      "summary": "Vorsingtraining, Rollenarbeit, Wagner-Partien oder Repertoire nach Wahl mit Jasmin Solfaghari.",
+      "href": "/meisterkurse-coaching/#meisterkurse:modal-music-drama-class-freiburg-april-2027",
+      "buttonLabel": "Details öffnen",
+      "sources": [
+        {
+          "label": "Klientinnenangabe / Kursankündigung 2027",
+          "href": ""
+        }
+      ]
+    },
+    {
+      "id": "music-drama-class-freiburg-mai-2027",
+      "category": "meisterkurs",
+      "categoryLabel": "Meisterkurs",
+      "dateLabel": "7.–9. Mai 2027, jeweils 10–13 und 15–18 Uhr",
+      "sortDate": "2027-05-07",
+      "endDate": "2027-05-09",
+      "day": "7–9",
+      "month": "Mai 2027",
+      "title": "Music Drama Class",
+      "subtitle": "Meisterkurs mit Abschlusskonzert",
+      "location": "Aula KHG, Freiburg",
+      "summary": "Vorsingtraining, Rollenarbeit, Wagner-Partien oder Repertoire nach Wahl mit Jasmin Solfaghari.",
+      "href": "/meisterkurse-coaching/#meisterkurse:modal-music-drama-class-freiburg-mai-2027",
+      "buttonLabel": "Details öffnen",
+      "sources": [
+        {
+          "label": "Klientinnenangabe / Kursankündigung 2027",
+          "href": ""
+        }
+      ]
+    },
+    {
+      "id": "music-drama-class-freiburg-september-2027",
+      "category": "meisterkurs",
+      "categoryLabel": "Meisterkurs",
+      "dateLabel": "24.–26. September 2027, jeweils 10–13 und 15–18 Uhr",
+      "sortDate": "2027-09-24",
+      "endDate": "2027-09-26",
+      "day": "24–26",
+      "month": "Sep 2027",
+      "title": "Music Drama Class",
+      "subtitle": "Meisterkurs mit Abschlusskonzert",
+      "location": "Aula KHG, Freiburg",
+      "summary": "Vorsingtraining, Rollenarbeit, Wagner-Partien oder Repertoire nach Wahl mit Jasmin Solfaghari.",
+      "href": "/meisterkurse-coaching/#meisterkurse:modal-music-drama-class-freiburg-september-2027",
+      "buttonLabel": "Details öffnen",
+      "sources": [
+        {
+          "label": "Klientinnenangabe / Kursankündigung 2027",
           "href": ""
         }
       ]

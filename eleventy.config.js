@@ -238,16 +238,29 @@ function chronological(items) {
   // hidden:true takes a course off the site without deleting its data
   // (e.g. a course that will not take place, pending a decision).
   items = (items || []).filter((item) => item && !item.hidden);
-  const today = new Date().toISOString().slice(0, 10);
-  const offen = (items || []).filter((item) => item && item.status === "offen");
-  const upcoming = (items || []).filter((item) => item && item.status !== "offen" && item.sortDate >= today);
-  const past = (items || []).filter((item) => item && item.status !== "offen" && item.sortDate < today);
+  // A course is over once its last day (endDate, else sortDate) has passed,
+  // whatever status is stored; course-status.js repeats this in the browser.
+  const today = berlinToday();
+  const endOf = (item) => item.endDate || item.sortDate;
+  items = items.map((item) => ({
+    ...item,
+    endDate: endOf(item),
+    status: endOf(item) < today ? "vergangen" : item.status
+  }));
+  const offen = items.filter((item) => item.status === "offen");
+  const upcoming = items.filter((item) => item.status !== "offen" && item.status !== "vergangen");
+  const past = items.filter((item) => item.status === "vergangen");
 
   offen.sort((a, b) => a.sortDate.localeCompare(b.sortDate));
   upcoming.sort((a, b) => a.sortDate.localeCompare(b.sortDate));
   past.sort((a, b) => b.sortDate.localeCompare(a.sortDate));
 
   return [...offen, ...upcoming, ...past];
+}
+
+// Homepage course tile: open courses, next one first.
+function openCourses(items) {
+  return chronological(items).filter((item) => item.status === "offen");
 }
 
 function galleryAfterHero(items, startIndex = 1) {
@@ -458,6 +471,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter("upcomingPerformances", upcomingPerformances);
   eleventyConfig.addFilter("hasCategory", hasCategory);
   eleventyConfig.addFilter("chronological", chronological);
+  eleventyConfig.addFilter("openCourses", openCourses);
   eleventyConfig.addFilter("galleryAfterHero", galleryAfterHero);
   eleventyConfig.addFilter("isExternalUrl", isExternalUrl);
   eleventyConfig.addFilter("creditLabel", creditLabel);

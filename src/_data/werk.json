@@ -1857,7 +1857,7 @@
         { "role": "L’expert en autographes", "performances": [{ "name": "Hartmut Schröder" }] },
         { "role": "Le jeune homme timide", "performances": [{ "name": "Berthold Schindler" }] }
       ],
-      "detailIntro": "Mit Claude Arrieus opéra bouffe „La cabine téléphonique“ kommt im Dezember 2026 ein selten gespieltes Stück französischen Musiktheaters zur deutschen Erstaufführung. Jasmin Solfaghari verantwortet Inszenierung und Ausstattung, Aurélien Bello die musikalische Leitung. Die Produktion im Maison de France, dem Sitz des Institut Français in Berlin, ist Teil der Reihe „Die lustigen Komponistinnen. Frauen im komischen Musiktheater um 1960“.",
+      "detailIntro": "Mit Claude Arrieus opéra bouffe „La cabine téléphonique“ kam im Dezember 2026 ein selten gespieltes Stück französischen Musiktheaters zur deutschen Erstaufführung. Jasmin Solfaghari verantwortete Inszenierung und Ausstattung, Aurélien Bello die musikalische Leitung. Die Produktion im Maison de France, dem Sitz des Institut Français in Berlin, war Teil der Reihe „Die lustigen Komponistinnen. Frauen im komischen Musiktheater um 1960“.",
       "detailSections": [
         {
           "heading": "Komponistin im Fokus",
@@ -1869,7 +1869,7 @@
         },
         {
           "heading": "Deutsche Erstaufführung in Berlin",
-          "body": "Gespielt wird am 4. und 11. Dezember 2026 jeweils um 19:30 Uhr in der Salle Boris Vian des Maison de France am Kurfürstendamm. Am ersten Abend folgt „Irma la Douce“ nach Marguerite Monnot, am zweiten die „Cabaret Songs“ von Madeleine Dring. Veranstalter ist Jazz am Helmholtzplatz e.V., gefördert wird die Reihe vom Hauptstadtkulturfonds."
+          "body": "Gespielt wurde am 4. und 11. Dezember 2026 jeweils um 19:30 Uhr in der Salle Boris Vian des Maison de France am Kurfürstendamm. Am ersten Abend folgte „Irma la Douce“ nach Marguerite Monnot, am zweiten die „Cabaret Songs“ von Madeleine Dring. Veranstalter war Jazz am Helmholtzplatz e.V., gefördert wurde die Reihe vom Hauptstadtkulturfonds."
         }
       ],
       "publicationFeature": {
@@ -1879,16 +1879,8 @@
         "body": "Vier Abende mit Werken von Claude Arrieu, Marguerite Monnot und Madeleine Dring im Maison de France und in der Brotfabrik Berlin. Veranstaltet von Jazz am Helmholtzplatz e.V., gefördert vom Hauptstadtkulturfonds.",
         "factsLabel": "Termine der Reihe",
         "facts": [
-          {
-            "text": "4.12.2026 · La cabine téléphonique und Irma la Douce · Maison de France, 19:30 Uhr",
-            "href": "https://www.eventbrite.de/e/die-lustigen-komponistinnen-tickets-2003266487992",
-            "label": "Tickets"
-          },
-          {
-            "text": "11.12.2026 · La cabine téléphonique und Cabaret Songs · Maison de France, 19:30 Uhr",
-            "href": "https://www.eventbrite.de/e/die-lustigen-komponistinnen-tickets-2003266848069",
-            "label": "Tickets"
-          },
+          "4.12.2026 · La cabine téléphonique und Irma la Douce · Maison de France, 19:30 Uhr",
+          "11.12.2026 · La cabine téléphonique und Cabaret Songs · Maison de France, 19:30 Uhr",
           "18.12.2026 · Irma la Douce und Cabaret Songs · Brotfabrik, 20 Uhr",
           "19.12.2026 · Das lustige Komponistinnen Quartett · Brotfabrik, 20 Uhr"
         ],
@@ -1913,7 +1905,7 @@
           "source": "Jasmin Solfaghari / LinkedIn",
           "date": "2026",
           "href": "https://de.linkedin.com/in/jasmin-solfaghari-a6ba3127",
-          "summary": "Öffentlicher Projektpost zur geplanten Inszenierung und Ausstattung von Claude Arrieus opéra bouffe am Institut Français Berlin, Premiere 4. Dezember 2026, zweite Vorstellung 11. Dezember 2026."
+          "summary": "Öffentlicher Projektpost zur Inszenierung und Ausstattung von Claude Arrieus opéra bouffe am Institut Français Berlin, Premiere 4. Dezember 2026, zweite Vorstellung 11. Dezember 2026."
         }
       ],
       "externalLinks": [

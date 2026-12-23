@@ -1035,6 +1035,11 @@
     margin-top: var(--space-3);
   }
 
+  /* Long role labels may wrap instead of pushing performer names off-screen. */
+  .work-detail__team-cast .work-detail__credits {
+    grid-template-columns: fit-content(50%) minmax(0, 1fr);
+  }
+
   .work-detail__text-grid {
     grid-template-columns: 1fr;
   }

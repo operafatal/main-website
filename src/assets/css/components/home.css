@@ -107,6 +107,10 @@
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
 }
 
+.home-course-tile__card[hidden] {
+  display: none;
+}
+
 .home-course-tile__card:hover {
   border-color: color-mix(in srgb, var(--color-bg) 36%, transparent);
 }
