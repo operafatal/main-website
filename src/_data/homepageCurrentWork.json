@@ -14,7 +14,8 @@
       "src": "/assets/img/der-schmetterling/schmetterling-dirk-rueckschloss-327.jpg",
       "alt": "Bühnenszene aus der Uraufführung von Schmetterling am Eduard-von-Winterstein-Theater Annaberg-Buchholz",
       "credit": "Foto: Dirk Rückschloß / Pixore Photography"
-    }
+    },
+    "hidden": true
   },
   {
     "type": "Inszenierung",
@@ -67,7 +68,8 @@
       "alt": "Plakat „Die lustigen Komponistinnen“ mit gezeichneter Frau in einer Telefonzelle",
       "credit": "Plakat: Jazz am Helmholtzplatz e.V.",
       "position": "center top"
-    }
+    },
+    "hidden": true
   },
   {
     "type": "Meisterkurs",

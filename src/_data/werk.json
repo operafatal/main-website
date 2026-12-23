@@ -9,10 +9,6 @@
       "label": "Oper für Einsteiger"
     },
     {
-      "slug": "zeitgenoessisch",
-      "label": "Zeitgenössische Oper"
-    },
-    {
       "slug": "familie-operette",
       "label": "Operette"
     }
@@ -1218,7 +1214,7 @@
       "composer": "Stefan Hippe",
       "place": "Staatstheater Nürnberg",
       "year": "2000",
-      "category": "zeitgenoessisch",
+      "category": "oper",
       "featured": false,
       "note": "Uraufführung am Staatstheater Nürnberg.",
       "credits": {
@@ -1231,7 +1227,7 @@
       ],
       "slug": "a-lady-dies",
       "href": "/inszenierungen/a-lady-dies/",
-      "categoryLabel": "Zeitgenössische Oper",
+      "categoryLabel": "Oper",
       "visual": {
         "type": "image",
         "src": "/assets/img/a-lady-dies/a-lady-dies-27022678.jpg",
@@ -1280,7 +1276,7 @@
       "composer": "Hans Werner Henze",
       "place": "Oper Köln",
       "year": "2005",
-      "category": "zeitgenoessisch",
+      "category": "oper",
       "featured": false,
       "credits": {
         "musikalischeLeitung": "Markus Stenz",
@@ -1325,7 +1321,7 @@
       ],
       "slug": "the-bassarids",
       "href": "/inszenierungen/the-bassarids/",
-      "categoryLabel": "Zeitgenössische Oper",
+      "categoryLabel": "Oper",
       "visual": {
         "type": "image",
         "src": "/assets/img/the-bassarids/bassarids-27022661.jpg",
@@ -1393,7 +1389,7 @@
       "composer": "Hans Georg Pflüger",
       "place": "Ludwigsburger Schlossfestspiele, Kelter Bietigheim",
       "year": "1994",
-      "category": "zeitgenoessisch",
+      "category": "oper",
       "featured": false,
       "note": "Uraufführung bei den Ludwigsburger Schlossfestspielen in der Kelter Bietigheim.",
       "credits": {
@@ -1417,7 +1413,7 @@
       ],
       "slug": "die-perle",
       "href": "/inszenierungen/die-perle/",
-      "categoryLabel": "Zeitgenössische Oper",
+      "categoryLabel": "Oper",
       "visual": {
         "type": "image",
         "src": "/assets/img/die-perle/die-perle-6895382.jpg",
@@ -1467,7 +1463,7 @@
       "composer": "Thomas Jahn",
       "place": "Scala Hamburg",
       "year": "1991",
-      "category": "zeitgenoessisch",
+      "category": "oper",
       "featured": false,
       "note": "Uraufführung in der Scala Hamburg.",
       "credits": {
@@ -1481,7 +1477,7 @@
       ],
       "slug": "tender-buttons",
       "href": "/inszenierungen/tender-buttons/",
-      "categoryLabel": "Zeitgenössische Oper",
+      "categoryLabel": "Oper",
       "visual": {
         "type": "image",
         "src": "/assets/img/tender-buttons/tender-buttons-6921777.jpg",
@@ -1536,7 +1532,7 @@
       "composer": "Arghyris Kounadis",
       "place": "Hochschule für Musik und Theater Hamburg",
       "year": "1987",
-      "category": "zeitgenoessisch",
+      "category": "oper",
       "featured": false,
       "note": "Diplominszenierung; Hamburgische Erstaufführung.",
       "credits": {
@@ -1567,7 +1563,7 @@
       ],
       "slug": "die-bassgeige",
       "href": "/inszenierungen/die-bassgeige/",
-      "categoryLabel": "Zeitgenössische Oper",
+      "categoryLabel": "Oper",
       "visual": {
         "type": "image",
         "src": "/assets/img/die-bassgeige/die-bassgeige-27022673.jpg",
@@ -1623,7 +1619,7 @@
       "composer": "Sarah Nemtsov",
       "place": "Münchner Biennale, Muffathalle (Muffatwerk)",
       "year": "2012",
-      "category": "zeitgenoessisch",
+      "category": "oper",
       "featured": false,
       "credits": {
         "musikalischeLeitung": "Rüdiger Bohn",
@@ -1678,7 +1674,7 @@
       ],
       "slug": "l-absence",
       "href": "/inszenierungen/l-absence/",
-      "categoryLabel": "Zeitgenössische Oper",
+      "categoryLabel": "Oper",
       "visual": {
         "type": "image",
         "src": "/assets/img/l-absence/l-absence-01.jpg",
@@ -1830,11 +1826,11 @@
       "composer": "Musik: Claude Arrieu · Libretto: Michel Vaucaire",
       "place": "Maison de France (Institut Français), Berlin",
       "year": "2026",
-      "category": "zeitgenoessisch",
+      "category": "oper",
       "featured": false,
       "slug": "la-cabine-telephonique",
       "href": "/inszenierungen/la-cabine-telephonique/",
-      "categoryLabel": "Zeitgenössische Oper",
+      "categoryLabel": "Oper",
       "visual": {
         "type": "image",
         "src": "/assets/img/la-cabine-telephonique/die-lustigen-komponistinnen-plakat.jpg",
