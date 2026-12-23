@@ -990,6 +990,40 @@ button.course-preview-card {
   padding: clamp(var(--space-6), 5vw, var(--space-10));
 }
 
+/* Photos of a finished course. Shown whole (contain) — group shots differ a
+   lot in width and cropping would cut people off. */
+.course-modal__gallery {
+  min-width: 0;
+}
+
+/* Below 1101px the carousel sizes itself and puts its arrows underneath. */
+@media (min-width: 1101px) {
+  .course-modal__gallery .editorial-carousel__carousel--photo {
+    block-size: 440px;
+  }
+}
+
+.course-modal__gallery .editorial-carousel__photo::after {
+  display: none;
+}
+
+.course-modal__gallery .editorial-carousel__photo {
+  background: var(--color-bg-subtle);
+}
+
+.course-modal__gallery .editorial-carousel__photo img {
+  object-fit: contain;
+  transform: none;
+}
+
+.course-modal__gallery .editorial-carousel--photo .editorial-carousel__control--previous {
+  left: var(--space-3);
+}
+
+.course-modal__gallery .editorial-carousel--photo .editorial-carousel__control--next {
+  right: var(--space-3);
+}
+
 /* Intro text + flyer side by side — flyer sits level with the copy that
    describes the masterclass, not a full-height sidebar of its own. */
 .course-modal__content {
