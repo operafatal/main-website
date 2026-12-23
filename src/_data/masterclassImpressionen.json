@@ -1,5 +1,17 @@
 [
   {
+    "src": "/assets/img/masterclass/freiburg-2026-gruppe.jpg",
+    "alt": "Jasmin Solfaghari mit den Teilnehmenden des Meisterkurses Freiburg nach dem Abschlusskonzert, Dezember 2026",
+    "position": "center 20%",
+    "scale": 1
+  },
+  {
+    "src": "/assets/img/masterclass/freiburg-2026-moderation.jpg",
+    "alt": "Jasmin Solfaghari moderiert das Abschlusskonzert des Meisterkurses in Freiburg",
+    "position": "center 22%",
+    "scale": 1
+  },
+  {
     "src": "/assets/img/masterclass/stuttgart-2026-konzert-ensemble.jpg",
     "alt": "Abschlusskonzert des Wagner-Meisterkurses in den nosolo studios Stuttgart, Oktober 2026",
     "position": "center 45%",

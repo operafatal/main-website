@@ -10,6 +10,7 @@
   (interested singers just email masterclass@solfaghari.com), no booking
   system needed yet.
 #}
+{% from "components/editorial-carousel.njk" import editorialCarousel %}
 {% macro courseModal(course) %}
   <dialog class="course-modal" id="modal-{{ course.id }}" aria-labelledby="modal-{{ course.id }}-title">
     <div class="course-modal__inner">
@@ -34,6 +35,13 @@
       </header>
 
       <div class="course-modal__body">
+        {# Photos of a finished course: fill details.gallery in masterclasses.json. #}
+        {% if course.details.gallery and course.details.gallery.length %}
+          <div class="course-modal__gallery">
+            {{ editorialCarousel("modal-" + course.id + "-bilder", "", "", "Bilder aus dem Meisterkurs", course.details.gallery, "photo") }}
+          </div>
+        {% endif %}
+
         <div class="course-modal__content">
           {% if course.details.intro %}
             <div class="course-modal__intro">

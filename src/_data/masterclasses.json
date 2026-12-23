@@ -74,6 +74,24 @@
           "label": "Anmeldung",
           "email": "masterclass@solfaghari.com"
         }
+      ],
+      "gallery": [
+        {
+          "src": "/assets/img/masterclass/stuttgart-2026-konzert-ensemble.jpg",
+          "alt": "Abschlusskonzert des Wagner-Meisterkurses in den nosolo studios Stuttgart, Oktober 2026"
+        },
+        {
+          "src": "/assets/img/masterclass/stuttgart-2026-konzert-gruppe.jpg",
+          "alt": "Teilnehmende des Meisterkurses Stuttgart nach dem Abschlusskonzert"
+        },
+        {
+          "src": "/assets/img/masterclass/stuttgart-2026-konzert-applaus.jpg",
+          "alt": "Applaus beim Abschlusskonzert in den nosolo studios Stuttgart"
+        },
+        {
+          "src": "/assets/img/masterclass/stuttgart-2026-team.jpg",
+          "alt": "Jasmin Solfaghari mit dem Team der nosolo studios Stuttgart"
+        }
       ]
     }
   },
@@ -92,10 +110,10 @@
     "details": {
       "zeiten": "Abschlusskonzert am 18. Dezember, 15 Uhr (Eintritt frei, Spenden erbeten)",
       "adresse": "Aula der KHG, Lorettostr. 20, 79100 Freiburg",
-      "klavier": "Philipp Rivinius",
+      "klavier": "Philip Rivinius",
       "intro": [
         "Arbeit mit und ohne Klavierbegleitung an Partien, die gezielt für Vorsingen vorbereitet werden sollen. Drei Tage Einzel- und Gruppenunterricht: musikalische Struktur, Dramaturgie, Diktion, dramatischer Ausdruck.",
-        "Am 18. Dezember um 15 Uhr öffentliches Konzert der Kursteilnehmer mit Arien von Mozart, Tschaikowski, Wagner und mehr – Klavier: Philipp Rivinius, Moderation: Jasmin Solfaghari. Eintritt frei, Spenden erbeten."
+        "Am 18. Dezember um 15 Uhr öffentliches Konzert der Kursteilnehmer mit Arien von Mozart, Tschaikowski, Wagner und mehr – Klavier: Philip Rivinius, Moderation: Jasmin Solfaghari. Eintritt frei, Spenden erbeten."
       ],
       "teilnehmerzahl": "10 Plätze",
       "sprachen": "Deutsch, Französisch, Englisch, Italienisch",
@@ -105,6 +123,28 @@
         {
           "label": "Anmeldung",
           "email": "masterclass@solfaghari.com"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/assets/img/masterclass/freiburg-2026-verbeugung.jpg",
+          "alt": "Jasmin Solfaghari und die Teilnehmenden verbeugen sich nach dem Abschlusskonzert in Freiburg"
+        },
+        {
+          "src": "/assets/img/masterclass/freiburg-2026-gruppe.jpg",
+          "alt": "Jasmin Solfaghari mit den Teilnehmenden des Meisterkurses Freiburg nach dem Abschlusskonzert, Dezember 2026"
+        },
+        {
+          "src": "/assets/img/masterclass/freiburg-2026-applaus.jpg",
+          "alt": "Applaus auf der Bühne nach dem Abschlusskonzert in Freiburg"
+        },
+        {
+          "src": "/assets/img/masterclass/freiburg-2026-moderation.jpg",
+          "alt": "Jasmin Solfaghari moderiert das Abschlusskonzert des Meisterkurses in Freiburg"
+        },
+        {
+          "src": "/assets/img/masterclass/freiburg-2026-kursgruppe.jpg",
+          "alt": "Gruppenbild des Meisterkurses Freiburg am Flügel"
         }
       ]
     }
@@ -233,7 +273,7 @@
           "email": "masterclass@solfaghari.com"
         }
       ],
-      "klavier": "Philipp Rivinius"
+      "klavier": "Philip Rivinius"
     }
   },
   {
@@ -262,7 +302,7 @@
           "email": "masterclass@solfaghari.com"
         }
       ],
-      "klavier": "Philipp Rivinius"
+      "klavier": "Philip Rivinius"
     }
   }
 ]
